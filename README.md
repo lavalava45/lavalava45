@@ -35,16 +35,6 @@ My approach combines human-directed requirements and architecture with AI-assist
 | [06 — TypeBridge: Multilingual Desktop Input Engineering](https://github.com/lavalava45/lavalava45/blob/main/portfolio/typebridge.md) | Windows input, multilingual processing, privacy |
 | [07 — Pocket Jazz Radio: Embedded Music and Learning Companion](https://github.com/lavalava45/lavalava45/blob/main/portfolio/pocket-jazz-radio.md) | Embedded C++, audio, offline education |
 
-### Featured Projects
-
-| Project | Description |
-| --- | --- |
-| [COS Fork](https://github.com/lavalava45/chat-on-steroids-FORK) | Independent fork and AI-assisted engineering workflows |
-| [PaintPilot](https://github.com/lavalava45/paintpilot-mcp) | Experimental Photoshop MCP integration |
-| [Convergence Guard](https://github.com/lavalava45/convergence-guard) | Multi-agent decision-analysis protocol |
-| [TypeBridge](https://github.com/lavalava45/TypeBridge) | Multilingual local Windows input automation |
-| [Pocket Jazz Radio](https://github.com/lavalava45/cardputer-pocket-jazz-radio) | Embedded jazz radio and offline education |
-
 ### Professional Opportunities
 
 Open to discussing project-based collaboration and consulting in AI workflow engineering, agent orchestration, automation reliability, and MCP integrations.
