@@ -21,10 +21,10 @@ One-shot generated images are not the same as an editable design workflow. Profe
 | Resource | What it shows |
 | --- | --- |
 | [Project repository](https://github.com/lavalava45/paintpilot-mcp) | Implementation, documentation, licensing, and project limitations. |
-| [Technical architecture](https://github.com/lavalava45/paintpilot-mcp/blob/main/docs/architecture.md) | Integration structure and execution responsibilities. |
-| [Recorded painting demonstration](https://github.com/lavalava45/paintpilot-mcp/blob/main/docs/showcase.md) | A curated recording of actual agent-driven Photoshop operations, with source-process and editing notes. |
-| [Painting profiles](https://github.com/lavalava45/paintpilot-mcp/blob/main/docs/en/painting-profiles.md) | Guarded workflows, scope, and practical limitations. |
-| [Development roadmap](https://github.com/lavalava45/paintpilot-mcp/blob/main/docs/PAINTING-ROADMAP.md) | Ongoing engineering and artistic acceptance work. |
+| [Technical architecture](https://github.com/lavalava45/paintpilot-mcp/blob/digital-painting/docs/architecture.md) | Integration structure and execution responsibilities. |
+| [Recorded painting demonstration](https://github.com/lavalava45/paintpilot-mcp/blob/digital-painting/docs/showcase.md) | A curated recording of actual agent-driven Photoshop operations, with source-process and editing notes. |
+| [Painting profiles](https://github.com/lavalava45/paintpilot-mcp/blob/digital-painting/docs/en/painting-profiles.md) | Guarded workflows, scope, and practical limitations. |
+| [Development roadmap](https://github.com/lavalava45/paintpilot-mcp/blob/digital-painting/docs/PAINTING-ROADMAP.md) | Ongoing engineering and artistic acceptance work. |
 
 ## Status and limitations
 
