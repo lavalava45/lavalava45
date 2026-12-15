@@ -6,7 +6,7 @@ Open-source contributor focused on improving AI-powered desktop applications, au
 
 ### Open-source contributions
 
-- **29 merged pull requests** to Chat On Steroids — a project with 5.9k+ GitHub stars. <!-- cos-merged-pr-count -->
+- **30 merged pull requests** to Chat On Steroids — a project with 5.9k+ GitHub stars. <!-- cos-merged-pr-count -->
 - Session recovery and crash-safe persistence.
 - Race-condition detection and regression testing.
 - MCP integrations and plugin lifecycle reliability.

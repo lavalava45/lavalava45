@@ -12,7 +12,7 @@ I maintain a customized COS fork and use AI-assisted engineering to isolate usef
 
 ## Verified results
 
-GitHub lists **29 merged PRs** from my account in Chat On Steroids, a project with over 5,900 stars. <!-- cos-merged-pr-count -->
+GitHub lists **30 merged PRs** from my account in Chat On Steroids, a project with over 5,900 stars. <!-- cos-merged-pr-count -->
 
 *The PR count is refreshed automatically by GitHub Actions.*
 
